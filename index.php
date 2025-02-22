@@ -320,8 +320,8 @@
                 <div class="row">
                     <div class="col-lg-12">
                         <div class="section-title text-center">
-                            <span class="subtitle">Visit my portfolio and keep your feedback</span>
-                            <h2 class="title">My Portfolio</h2>
+                            <span class="subtitle">Visit my project and keep your feedback</span>
+                            <h2 class="title">My Project</h2>
                         </div>
                     </div>
                 </div>
