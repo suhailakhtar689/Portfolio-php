@@ -12,7 +12,7 @@
 
         </div>
     </header>
-    <!-- End Header Area -->  
+    <!-- End Header Area -->
     <!-- Start Popup Mobile Menu  -->
     <div class="popup-mobile-menu">
         <div class="inner">
@@ -108,10 +108,11 @@
                                         <p class="description">Hello! my name is Suhail Akhtar, I am a highly skilled
                                             Full
                                             Stack Developer with a passion for building dynamic and high-performing web
-                                            applications. With strong proficiency in PHP and the Laravel Codeigniter framework, I
+                                            applications. With strong proficiency in PHP and the Laravel Codeigniter
+                                            framework, I
                                             specialize in delivering effective solutions for complex challenges while
                                             maintaining clean, optimized code.
-                                           <br>
+                                            <br>
                                             I enjoy the constant change in the technologies used in the area and love
                                             diving into new frameworks and technologies.
 
@@ -127,7 +128,9 @@
                                                 </li>
                                                 <li class="instagram"><a href="#"><i data-feather="instagram"></i></a>
                                                 </li>
-                                                <li class="linkedin"><a href="https://www.linkedin.com/in/suhail--akhtar/"><i data-feather="linkedin"></i></a>
+                                                <li class="linkedin"><a
+                                                        href="https://www.linkedin.com/in/suhail--akhtar/"><i
+                                                            data-feather="linkedin"></i></a>
                                                 </li>
                                             </ul>
                                         </div>
@@ -149,7 +152,7 @@
                         <div class="order-1 order-lg-2 col-lg-5">
                             <div class="thumbnail">
                                 <div class="inner">
-                                     <img src="assets/images/suhail_bg.png" alt="Personal Portfolio Images">
+                                    <img src="assets/images/suhail_bg.png" alt="Personal Portfolio Images">
                                 </div>
                             </div>
                         </div>
@@ -195,7 +198,7 @@
                         </div>
                     </div>
                     <!-- End SIngle Service -->
-                     
+
                     <!-- Start Single Service -->
                     <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="300" data-aos-once="true"
                         class="col-lg-6 col-xl-4 col-md-6 col-sm-12 col-12 mt--50 mt_md--30 mt_sm--30">
@@ -340,7 +343,8 @@
                                             <a href="javascript:void(0)">Development</a>
                                         </div>
                                         <div class="meta">
-                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up" style="width: 20px; height: 20px; padding-bottom: 5%;" ></i></a>
+                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up"
+                                                        style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
                                                 600</span>
                                         </div>
                                     </div>
@@ -355,7 +359,7 @@
                     <!-- Start Single Portfolio -->
                     <div data-aos="fade-up" data-aos-delay="300" data-aos-once="true"
                         class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
-                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="#exampleModalCenter-6">
+                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="#exampleModalCenter-9">
                             <div class="inner">
                                 <div class="thumbnail">
                                     <a href="javascript:void(0)">
@@ -368,13 +372,14 @@
                                             <a href="javascript:void(0)">Development</a>
                                         </div>
                                         <div class="meta">
-                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up" style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
+                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up"
+                                                        style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
                                                 750</span>
                                         </div>
                                     </div>
                                     <h4 class="title"><a href="javascript:void(0)">E-shoper Online Shopping Platform
                                             with Razorpay Integration
-                                          </a></h4>
+                                        </a></h4>
                                 </div>
                             </div>
                         </div>
@@ -397,12 +402,13 @@
                                             <a href="javascript:void(0)">Development</a>
                                         </div>
                                         <div class="meta">
-                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up" style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
+                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up"
+                                                        style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
                                                 630</span>
                                         </div>
                                     </div>
                                     <h4 class="title"><a href="javascript:void(0)">Personal Financial Budget Analysis
-                                           </a></h4>
+                                        </a></h4>
                                 </div>
                             </div>
                         </div>
@@ -425,7 +431,8 @@
                                             <a href="javascript:void(0)">Web design</a>
                                         </div>
                                         <div class="meta">
-                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up" style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
+                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up"
+                                                        style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
                                                 360</span>
                                         </div>
                                     </div>
@@ -454,12 +461,13 @@
                                             <a href="javascript:void(0)">Web Design</a>
                                         </div>
                                         <div class="meta">
-                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up" style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
+                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up"
+                                                        style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
                                                 280</span>
                                         </div>
                                     </div>
                                     <h4 class="title"><a href="javascript:void(0)">Dentist Website Landing Design
-                                            </a></h4>
+                                        </a></h4>
                                 </div>
                             </div>
                         </div>
@@ -482,13 +490,14 @@
                                             <a href="javascript:void(0)">Web Design</a>
                                         </div>
                                         <div class="meta">
-                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up" style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
+                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up"
+                                                        style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
                                                 690</span>
                                         </div>
                                     </div>
                                     <h4 class="title"><a href="javascript:void(0)"> Tour & Travel Website Landing Design
                                             & Services
-                                            </a></h4>
+                                        </a></h4>
                                 </div>
                             </div>
                         </div>
@@ -498,8 +507,9 @@
             </div>
         </div>
 
-
         <!-- End portfolio Area -->
+
+
         <!-- Start Resume Area -->
         <div class="rn-resume-area rn-section-gap section-separator" id="resume">
             <div class="container">
@@ -717,7 +727,7 @@
                                                     <!-- End Single Progress Charts -->
 
 
-                                                          <!-- Start Single Progress Charts -->
+                                                    <!-- Start Single Progress Charts -->
                                                     <div class="progress-charts">
                                                         <h6 class="heading heading-h6">Sketch</h6>
                                                         <div class="progress">
@@ -730,7 +740,7 @@
                                                     </div>
                                                     <!-- End Single Progress Charts -->
 
-                                                               <!-- Start Single Progress Charts -->
+                                                    <!-- Start Single Progress Charts -->
                                                     <div class="progress-charts">
                                                         <h6 class="heading heading-h6">InVision</h6>
                                                         <div class="progress">
@@ -743,8 +753,8 @@
                                                     </div>
                                                     <!-- End Single Progress Charts -->
 
-                                                     
-                                                               <!-- Start Single Progress Charts -->
+
+                                                    <!-- Start Single Progress Charts -->
                                                     <div class="progress-charts">
                                                         <h6 class="heading heading-h6">Adobe Photoshop </h6>
                                                         <div class="progress">
@@ -757,7 +767,7 @@
                                                     </div>
                                                     <!-- End Single Progress Charts -->
 
-                                                    
+
                                                 </div>
                                             </div>
                                         </div>
@@ -795,7 +805,7 @@
                                                     </div>
                                                     <!-- End Single Progress Charts -->
 
-                                                    
+
                                                     <!-- Start Single Progress Charts -->
                                                     <div class="progress-charts">
                                                         <h6 class="heading heading-h6">Bootstrap</h6>
@@ -849,7 +859,7 @@
                                                     <!-- End Single Progress Charts -->
 
 
-                                                          <!-- Start Single Progress Charts -->
+                                                    <!-- Start Single Progress Charts -->
                                                     <div class="progress-charts">
                                                         <h6 class="heading heading-h6">PHP</h6>
                                                         <div class="progress">
@@ -862,8 +872,8 @@
                                                     </div>
                                                     <!-- End Single Progress Charts -->
 
-                                                         <!-- Start Single Progress Charts -->
-                                                         <div class="progress-charts">
+                                                    <!-- Start Single Progress Charts -->
+                                                    <div class="progress-charts">
                                                         <h6 class="heading heading-h6">Laravel</h6>
                                                         <div class="progress">
                                                             <div class="progress-bar wow fadeInLeft"
@@ -877,8 +887,8 @@
 
 
 
-                                                        <!-- Start Single Progress Charts -->
-                                                        <div class="progress-charts">
+                                                    <!-- Start Single Progress Charts -->
+                                                    <div class="progress-charts">
                                                         <h6 class="heading heading-h6">CodeIgniter</h6>
                                                         <div class="progress">
                                                             <div class="progress-bar wow fadeInLeft"
@@ -891,8 +901,8 @@
                                                     <!-- End Single Progress Charts -->
 
 
-                                                        <!-- Start Single Progress Charts -->
-                                                        <div class="progress-charts">
+                                                    <!-- Start Single Progress Charts -->
+                                                    <div class="progress-charts">
                                                         <h6 class="heading heading-h6">MySQl</h6>
                                                         <div class="progress">
                                                             <div class="progress-bar wow fadeInLeft"
@@ -1112,7 +1122,7 @@
             </div>
         </div>
         <!-- ENd Mews Area -->
-         
+
         <!-- Start Contact section -->
         <div class="rn-contact-area rn-section-gap section-separator" id="contacts">
             <div class="container">
@@ -1166,24 +1176,24 @@
                                     <div class="col-lg-6">
                                         <div class="form-group">
                                             <label for="contact-name">Your Name</label>
-                                            <input class="form-control form-control-lg" name="name"
-                                                id="contact-name" type="text" required>
+                                            <input class="form-control form-control-lg" name="name" id="contact-name"
+                                                type="text" required>
                                         </div>
                                     </div>
 
                                     <div class="col-lg-6">
                                         <div class="form-group">
                                             <label for="contact-phone">Phone Number</label>
-                                            <input class="form-control" name="phone" id="contact-phone"
-                                                type="text" required>
+                                            <input class="form-control" name="phone" id="contact-phone" type="text"
+                                                required>
                                         </div>
                                     </div>
 
                                     <div class="col-lg-12">
                                         <div class="form-group">
                                             <label for="contact-email">Email</label>
-                                            <input class="form-control form-control-sm" id="contact-email"
-                                                name="email" type="email" required>
+                                            <input class="form-control form-control-sm" id="contact-email" name="email"
+                                                type="email" required>
                                         </div>
                                     </div>
 
@@ -1209,7 +1219,7 @@
                                             <i data-feather="arrow-right"></i>
                                         </button>
                                     </div>
-                                </form> 
+                                </form>
                             </div>
                         </div>
                     </div>
@@ -1219,6 +1229,65 @@
         <!-- End Contact section -->
 
         <!-- Modal Portfolio Body area Start -->
+        <div class="modal fade" id="exampleModalCenter-9" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true"><i data-feather="x"></i></span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6">
+                                <div class="portfolio-popup-thumbnail">
+                                    <div class="image">
+                                        <img class="w-100" src="assets/images/screenshoot-4.png" alt="slide">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6">
+                                <div class="text-content">
+                                    <h3>
+                                        <span>Featured - Development</span> E-shopers Online Shopping Platform with
+                                        Razorpay Integration
+                                    </h3>
+                                    <p class="mb--30">Developed a robust and dynamic e-commerce platform, eShoper,
+                                        leveraging the power of Laravel, tailored for seamless online shopping
+                                        experiences.
+                                        Razorpay Payment Gateway Integration: Ensured secure and smooth payment
+                                        processing for end-users.
+                                        User-Centric Design: Created an intuitive and responsive interface for enhanced
+                                        usability on all devices.
+                                        Laravel UI Bootstrap Auth: Integrated advanced authentication for user security
+                                        and trust.
+                                    </p>
+                                    <div class="button-group mt--20">
+                                        <!-- <a href="#" class="rn-btn thumbs-icon">
+                                            <span>LIKE THIS</span>
+                                            <i data-feather="thumbs-up"></i>
+                                        </a>
+                                        <a href="#" class="rn-btn">
+                                            <span>VIEW PROJECT</span>
+                                            <i data-feather="chevron-right"></i>
+                                        </a> -->
+                                    </div>
+
+                                </div>
+                                <!-- End of .text-content -->
+                            </div>
+                        </div>
+                        <!-- End of .row Body-->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
         <div class="modal fade" id="exampleModalCenter-5" tabindex="-1" role="dialog" aria-hidden="true">
             <div class="modal-dialog modal-dialog-centered" role="document">
                 <div class="modal-content">
@@ -1271,6 +1340,11 @@
                 </div>
             </div>
         </div>
+
+
+
+
+
 
 
         <div class="modal fade" id="exampleModalCenter-2" tabindex="-1" role="dialog" aria-hidden="true">
@@ -1427,6 +1501,7 @@
             </div>
         </div>
 
+
         <div class="modal fade" id="exampleModalCenter-6" tabindex="-1" role="dialog" aria-hidden="true">
             <div class="modal-dialog modal-dialog-centered" role="document">
                 <div class="modal-content">
@@ -1499,30 +1574,32 @@
                     <!-- End of .modal-header -->
 
                     <div class="modal-body">
-                        <img src="assets/images/blog-01.jpg" alt="news modal" class="img-fluid modal-feat-img" style="width: 50%; height: 80%">
+                        <img src="assets/images/blog-01.jpg" alt="news modal" class="img-fluid modal-feat-img"
+                            style="width: 50%; height: 80%">
                         <div class="news-details">
                             <!-- <span class="date">2 May, 2021</span> -->
                             <h2 class="title">T-shirt design is the part of design </h2>
                             <p style="text-align: justify;">1. Project Overview:
 
-Describe the purpose of the T-shirt designs (e.g., personal project, client work, or for a brand).
-Explain the design process (from concept to final product).
-<br>
-2. Visual Showcase:
-Include high-quality images of your T-shirt designs.
-Show mockups (using tools like Photoshop or online mockup generators).
-Technical Aspects:
-<br>
-3. Mention the tools used (e.g., Adobe Illustrator, Photoshop, or Figma).
-Discuss any web technologies involved if you created a T-shirt design preview tool.
-<br>
-4. Development Integration:
-If you've built a T-shirt customization web app, explain how users can interact with it.
-Share code snippets or challenges faced during development.
-User Experience Focus:
+                                Describe the purpose of the T-shirt designs (e.g., personal project, client work, or for
+                                a brand).
+                                Explain the design process (from concept to final product).
+                                <br>
+                                2. Visual Showcase:
+                                Include high-quality images of your T-shirt designs.
+                                Show mockups (using tools like Photoshop or online mockup generators).
+                                Technical Aspects:
+                                <br>
+                                3. Mention the tools used (e.g., Adobe Illustrator, Photoshop, or Figma).
+                                Discuss any web technologies involved if you created a T-shirt design preview tool.
+                                <br>
+                                4. Development Integration:
+                                If you've built a T-shirt customization web app, explain how users can interact with it.
+                                Share code snippets or challenges faced during development.
+                                User Experience Focus:
 
-Discuss how you ensured a good user experience (UX) in presenting the designs online.
-</p>
+                                Discuss how you ensured a good user experience (UX) in presenting the designs online.
+                            </p>
                         </div>
 
                         <!-- Comment Section Area Start -->
@@ -1571,13 +1648,18 @@ Discuss how you ensured a good user experience (UX) in presenting the designs on
                     <!-- End of .modal-header -->
 
                     <div class="modal-body">
-                        <img src="assets/images/blog-02.jpg" alt="news modal" class="img-fluid modal-feat-img" style="width: 50%; height: 80%">
+                        <img src="assets/images/blog-02.jpg" alt="news modal" class="img-fluid modal-feat-img"
+                            style="width: 50%; height: 80%">
                         <div class="news-details">
                             <!-- <span class="date">2 May, 2021</span> -->
-                            <h2 class="title">The services provide for design  </h2>
-                            <p style="text-align: justify;">1. Development Services: This section lists your skills related to coding, web development, and technical solutions like backend technologies, API integrations, and database management. <br>
-                                                            2. Design Services: Highlight your design skills, such as UI/UX design, responsive design, and branding (e.g., T-shirt designs). <br>
-                                                            3. Tone: The tone is professional yet approachable, emphasizing your versatility in both development and design.</p>
+                            <h2 class="title">The services provide for design </h2>
+                            <p style="text-align: justify;">1. Development Services: This section lists your skills
+                                related to coding, web development, and technical solutions like backend technologies,
+                                API integrations, and database management. <br>
+                                2. Design Services: Highlight your design skills, such as UI/UX design, responsive
+                                design, and branding (e.g., T-shirt designs). <br>
+                                3. Tone: The tone is professional yet approachable, emphasizing your versatility in both
+                                development and design.</p>
                         </div>
 
                         <!-- Comment Section Area Start -->
@@ -1627,14 +1709,18 @@ Discuss how you ensured a good user experience (UX) in presenting the designs on
                     <!-- End of .modal-header -->
 
                     <div class="modal-body">
-                        <img src="assets/images/blog-03.jpg" alt="news modal" class="img-fluid modal-feat-img" style="width: 50%; height: 80%">
+                        <img src="assets/images/blog-03.jpg" alt="news modal" class="img-fluid modal-feat-img"
+                            style="width: 50%; height: 80%">
                         <div class="news-details">
                             <!-- <span class="date">2 May, 2021</span> -->
                             <h2 class="title">Mobile app landing design & app maintain </h2>
-                            <p style="text-align: justify;">1. Responsive Design: Ensures the landing page works across all devices. <br>
-2. Regular Updates & Performance Monitoring: Keeps the app up-to-date and high-performing. <br>
-3. User Feedback Integration & Security Enhancements: Incorporates feedback from users and adds security updates. <br>
-4. Compatibility Checks: Ensures the app works on newer devices and OS versions.</p>
+                            <p style="text-align: justify;">1. Responsive Design: Ensures the landing page works across
+                                all devices. <br>
+                                2. Regular Updates & Performance Monitoring: Keeps the app up-to-date and
+                                high-performing. <br>
+                                3. User Feedback Integration & Security Enhancements: Incorporates feedback from users
+                                and adds security updates. <br>
+                                4. Compatibility Checks: Ensures the app works on newer devices and OS versions.</p>
                         </div>
 
                         <!-- Comment Section Area Start -->
@@ -1871,7 +1957,7 @@ Discuss how you ensured a good user experience (UX) in presenting the designs on
                                         </div>
                                     </div>
                                     <!-- End Single Content  -->
-                                     
+
                                     <!-- Start Single Content  -->
                                     <div class="col-lg-4 col-md-6 col-12">
                                         <div class="single-demo">
@@ -2387,9 +2473,7 @@ Discuss how you ensured a good user experience (UX) in presenting the designs on
                                             <div class="inner">
                                                 <div class="thumbnail">
                                                     <a href="index-politician-white-version.html">
-                                                        <img class="w-100"
-                                                            src=""
-                                                            alt="Personal Portfolio">
+                                                        <img class="w-100" src="" alt="Personal Portfolio">
                                                         <span class="overlay-content">
                                                             <span class="overlay-text">View Demo <i
                                                                     class="feather-external-link"></i></span>
