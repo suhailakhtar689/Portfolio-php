@@ -5,14 +5,12 @@
     <!-- Start Header -->
     <header class="rn-header haeder-default black-logo-version header--fixed header--sticky">
         <div class="header-wrapper rn-popup-mobile-menu m--0 row align-items-center">
-
-            <?php
-           include('partials\navbar.php');
-           ?>
-
+            <?php include('partials/navbar.php'); ?>
         </div>
     </header>
+
     <!-- End Header Area -->
+
     <!-- Start Popup Mobile Menu  -->
     <div class="popup-mobile-menu">
         <div class="inner">
@@ -112,7 +110,7 @@
                                             framework, I
                                             specialize in delivering effective solutions for complex challenges while
                                             maintaining clean, optimized code.
-                                            <br>
+                                            <!-- <br> -->
                                             I enjoy the constant change in the technologies used in the area and love
                                             diving into new frameworks and technologies.
 
@@ -152,7 +150,7 @@
                         <div class="order-1 order-lg-2 col-lg-5">
                             <div class="thumbnail">
                                 <div class="inner">
-                                    <img src="assets/images/suhail_bg.png" alt="Personal Portfolio Images">
+                                    <img src="assets/images/simple.png" alt="Personal Portfolio Images">
                                 </div>
                             </div>
                         </div>
@@ -275,7 +273,7 @@
                                     <i data-feather="database"></i>
                                 </div>
                                 <div class="content">
-                                    <h4 class="title"><a href="#">Database & Backend Services
+                                    <h4 class="title"><a href="#">Database Management
                                         </a></h4>
                                     <p class="description">Database Design & Management: Create efficient MySQL or
                                         PostgreSQL schemas and manage migrations. Data Migration Services: Migrate data
@@ -296,7 +294,7 @@
                                     <i data-feather="layout"></i>
                                 </div>
                                 <div class="content">
-                                    <h4 class="title"><a href="#">Front-End Integration
+                                    <h4 class="title"><a href="#">Front-End Development
                                         </a></h4>
                                     <p class="description"> Responsive UI Design: Create mobile-friendly, responsive
                                         interfaces using HTML, CSS (Bootstrap or Tailwind), and JavaScript. Template
@@ -308,6 +306,135 @@
                         </div>
                     </div>
                     <!-- End SIngle Service -->
+                    <!-- Start Single Service -->
+                    <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="500" data-aos-once="true"
+                        class="col-lg-6 col-xl-4 col-md-6 col-sm-12 col-12 mt--50 mt_md--30 mt_sm--30">
+                        <div class="rn-service">
+                            <div class="inner">
+                                <div class="icon">
+                                    <i data-feather="server"></i>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a href="#">Back-End Development
+                                        </a></h4>
+                                    <p class="description"> Writing secure and optimized backend code in PHP and
+                                        Laravel, Codeigniter managing complex logic and data processing.</p>
+                                    <a class="read-more-button" href="#"><i data-feather="arrow-right"></i></a>
+                                </div>
+                            </div>
+                            <a class="over-link" href="#"></a>
+                        </div>
+                    </div>
+                    <!-- End SIngle Service -->
+                    <!-- Start Single Service -->
+                    <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="500" data-aos-once="true"
+                        class="col-lg-6 col-xl-4 col-md-6 col-sm-12 col-12 mt--50 mt_md--30 mt_sm--30">
+                        <div class="rn-service">
+                            <div class="inner">
+                                <div class="icon">
+                                    <i data-feather="code"></i>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a href="#">Custom Web Solutions
+                                        </a></h4>
+                                    <p class="description">Building tailored web applications based on unique business
+                                        requirements with seamless UI/UX.
+
+                                        Custom CMS Development: Create or customize Content Management Systems (CMS) or
+                                        custom Laravel-based CMS.</p>
+                                    </p>
+                                    <a class="read-more-button" href="#"><i data-feather="arrow-right"></i></a>
+                                </div>
+                            </div>
+                            <a class="over-link" href="#"></a>
+                        </div>
+                    </div>
+                    <!-- End SIngle Service -->
+
+                    <!-- Start Single Service -->
+                    <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="500" data-aos-once="true"
+                        class="col-lg-6 col-xl-4 col-md-6 col-sm-12 col-12 mt--50 mt_md--30 mt_sm--30">
+                        <div class="rn-service">
+                            <div class="inner">
+                                <div class="icon">
+                                    <i data-feather="shopping-cart"></i>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a href="#">E-commerce Development
+                                        </a></h4>
+                                    <p class="description">Creating robust and scalable e-commerce platforms with
+                                        integrated payment gateways like Razorpay.
+
+                                        Implementing product catalogs, shopping carts, and order management systems.
+
+                                        Ensuring a seamless user experience across all devices.
+                                    </p>
+                                    <a class="read-more-button" href="#"><i data-feather="arrow-right"></i></a>
+                                </div>
+                            </div>
+                            <a class="over-link" href="#"></a>
+                        </div>
+                    </div>
+                    <!-- End SIngle Service -->
+
+                    <!-- Start Single Service -->
+                    <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="500" data-aos-once="true"
+                        class="col-lg-6 col-xl-4 col-md-6 col-sm-12 col-12 mt--50 mt_md--30 mt_sm--30">
+                        <div class="rn-service">
+                            <div class="inner">
+                                <div class="icon">
+                                    <i data-feather="monitor"></i>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a href="#">Admin Panels & Dashboards
+                                        </a></h4>
+                                    <p class="description">Developing feature-rich admin dashboards for business
+                                        management and analytics.
+                                        Implementing user management, data visualization, and reporting tools.
+                                        Developing feature-rich admin dashboards for business management and analytics.
+                                        Implementing user management, data visualization, and reporting tools.
+                                    </p>
+                                    <a class="read-more-button" href="#"><i data-feather="arrow-right"></i></a>
+                                </div>
+                            </div>
+                            <a class="over-link" href="#"></a>
+                        </div>
+                    </div>
+                    <!-- End SIngle Service -->
+
+
+                    <!-- Start Single Service -->
+                    <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="500" data-aos-once="true"
+                        class="col-lg-6 col-xl-4 col-md-6 col-sm-12 col-12 mt--50 mt_md--30 mt_sm--30">
+                        <div class="rn-service">
+                            <div class="inner">
+                                <div class="icon">
+                                    <i data-feather="mail"></i>
+                                </div>
+                                <div class="content">
+                                    <h4 class="title"><a href="#">Email Templates & Newsletters
+                                        </a></h4>
+                                    <p class="description">Creating responsive HTML email templates for marketing and
+                                        communication campaigns.
+
+                                        Implementing newsletter systems with subscription management and analytics.
+                                        Creating responsive HTML email templates for marketing and communication
+                                        campaigns.
+
+                                        Ensuring templates are compatible with various email clients and devices.
+
+                                    </p>
+                                    <a class="read-more-button" href="#"><i data-feather="arrow-right"></i></a>
+                                </div>
+                            </div>
+                            <a class="over-link" href="#"></a>
+                        </div>
+                    </div>
+                    <!-- End SIngle Service -->
+
+
+
+
 
                 </div>
             </div>
@@ -327,6 +454,132 @@
                 </div>
 
                 <div class="row row--25 mt--10 mt_md--10 mt_sm--10">
+                    <!-- Start Single Portfolio -->
+                    <div data-aos="fade-up" data-aos-delay="100" data-aos-once="true"
+                        class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
+                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="#exampleModalCenter-1">
+                            <div class="inner">
+                                <div class="thumbnail">
+                                    <a href="javascript:void(0)">
+                                        <img src="assets/images/Screenshot-2025.png" alt="Personal Portfolio Images">
+                                    </a>
+                                </div>
+                                <div class="content">
+                                    <div class="category-info">
+                                        <div class="category-list">
+                                            <a href="javascript:void(0)">Development</a>
+                                        </div>
+                                        <div class="meta">
+                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up"
+                                                        style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
+                                                1000</span>
+                                        </div>
+                                    </div>
+                                    <h4 class="title"><a href="javascript:void(0)">Kohler Elite Konnect – Website
+                                            Recovery, HTML Email & API Integration
+                                        </a></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Portfolio -->
+
+
+                    <!-- Start Single Portfolio -->
+                    <div data-aos="fade-up" data-aos-delay="100" data-aos-once="true"
+                        class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
+                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="#exampleModalCenter-7">
+                            <div class="inner">
+                                <div class="thumbnail">
+                                    <a href="javascript:void(0)">
+                                        <img src="assets/images/screenshot-6.png" alt="Personal Portfolio Images">
+                                    </a>
+                                </div>
+                                <div class="content">
+                                    <div class="category-info">
+                                        <div class="category-list">
+                                            <a href="javascript:void(0)">Development</a>
+                                        </div>
+                                        <div class="meta">
+                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up"
+                                                        style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
+                                                600</span>
+                                        </div>
+                                    </div>
+                                    <h4 class="title"><a href="javascript:void(0)"> Merino Emeraldz – UI Enhancements &
+                                            Website Maintenance
+                                        </a></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Portfolio -->
+
+                    <!-- Start Single Portfolio -->
+                    <div data-aos="fade-up" data-aos-delay="100" data-aos-once="true"
+                        class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
+                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="#exampleModalCenter-11">
+                            <div class="inner">
+                                <div class="thumbnail">
+                                    <a href="javascript:void(0)">
+                                        <img src="assets/images/captain.png" alt="Personal Portfolio Images">
+                                    </a>
+                                </div>
+                                <div class="content">
+                                    <div class="category-info">
+                                        <div class="category-list">
+                                            <a href="javascript:void(0)">Development</a>
+                                        </div>
+                                        <div class="meta">
+                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up"
+                                                        style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
+                                                600</span>
+                                        </div>
+                                    </div>
+                                    <h4 class="title"><a href="javascript:void(0)"> Captain Steel – New UI Design &
+                                            Backoffice Development
+
+                                        </a></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Portfolio -->
+
+
+                    <!-- Start Single Portfolio -->
+                    <div data-aos="fade-up" data-aos-delay="100" data-aos-once="true"
+                        class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
+                        <div class="rn-portfolio" data-bs-toggle="modal" data-bs-target="#exampleModalCenter-10">
+                            <div class="inner">
+                                <div class="thumbnail">
+                                    <a href="javascript:void(0)">
+                                        <img src="assets/images/m-prime.webp" alt="Personal Portfolio Images"
+                                            style="width: 95%; height:213px;">
+                                    </a>
+                                </div>
+                                <div class="content">
+                                    <div class="category-info">
+                                        <div class="category-list">
+                                            <a href="javascript:void(0)">Development</a>
+                                        </div>
+                                        <div class="meta">
+                                            <span><a href="javascript:void(0)"><i data-feather="thumbs-up"
+                                                        style="width: 20px; height: 20px; padding-bottom: 5%;"></i></a>
+                                                600</span>
+                                        </div>
+                                    </div>
+                                    <h4 class="title"><a href="javascript:void(0)"> Merino eMERaldz Prime Dynamic
+                                            Application Page
+                                        </a></h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- End Single Portfolio -->
+
+
+
                     <!-- Start Single Portfolio -->
                     <div data-aos="fade-up" data-aos-delay="100" data-aos-once="true"
                         class="col-lg-6 col-xl-4 col-md-6 col-12 mt--50 mt_md--30 mt_sm--30">
@@ -355,6 +608,7 @@
                         </div>
                     </div>
                     <!-- End Single Portfolio -->
+
 
                     <!-- Start Single Portfolio -->
                     <div data-aos="fade-up" data-aos-delay="300" data-aos-once="true"
@@ -1039,24 +1293,21 @@
 
                     <!-- Start Single blog -->
                     <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="100" data-aos-once="true"
-                        class="col-lg-6 col-xl-4 mt--30 col-md-6 col-sm-12 col-12 mt--30">
+                        class="col-lg-6 col-xl-4 mt--30 col-md-6 col-sm-12 col-12 aos-init aos-animate">
                         <div class="rn-blog" data-bs-toggle="modal" data-bs-target="#exampleModalCenters1">
                             <div class="inner">
                                 <div class="thumbnail">
                                     <a href="javascript:void(0)">
-                                        <img src="assets/images/blog-01.jpg" alt="Personal Portfolio Images">
+                                        <img src="assets/images/blog-01.jpg" alt="Laravel Blog">
                                     </a>
                                 </div>
                                 <div class="content">
                                     <div class="category-info">
                                         <div class="category-list">
-                                            <a href="javascript:void(0)">Canada</a>
-                                        </div>
-                                        <div class="meta">
-                                            <!-- <span><i class="feather-clock"></i> 2 min read</span> -->
+                                            <a href="javascript:void(0)">Development</a>
                                         </div>
                                     </div>
-                                    <h4 class="title"><a href="javascript:void(0)">T-shirt design is the part of design
+                                    <h4 class="title"><a href="javascript:void(0)">API Integration in Laravel
                                             <i class="feather-arrow-up-right"></i></a></h4>
                                 </div>
                             </div>
@@ -1065,26 +1316,23 @@
                     <!-- End Single blog -->
 
                     <!-- Start Single blog -->
-                    <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="150" data-aos-once="true"
-                        class="col-lg-6 col-xl-4 mt--30 col-md-6 col-sm-12 col-12 mt--30">
+                    <div data-aos="fade-up" data-aos-duration="500" data-aos-delay="200" data-aos-once="true"
+                        class="col-lg-6 col-xl-4 mt--30 col-md-6 col-sm-12 col-12 aos-init aos-animate">
                         <div class="rn-blog" data-bs-toggle="modal" data-bs-target="#exampleModalCenters2">
                             <div class="inner">
                                 <div class="thumbnail">
                                     <a href="javascript:void(0)">
-                                        <img src="assets/images/blog-02.jpg" alt="Personal Portfolio Images">
+                                        <img src="assets/images/blog-02.jpg" alt="UI/UX Blog">
                                     </a>
                                 </div>
                                 <div class="content">
                                     <div class="category-info">
                                         <div class="category-list">
-                                            <a href="javascript:void(0)">Development</a>
-                                        </div>
-                                        <div class="meta">
-                                            <!-- <span><i class="feather-clock"></i> 2 hour read</span> -->
+                                            <a href="javascript:void(0)">Debugging</a>
                                         </div>
                                     </div>
-                                    <h4 class="title"><a href="javascript:void(0)">The services provide for design <i
-                                                class="feather-arrow-up-right"></i></a></h4>
+                                    <h4 class="title"><a href="javascript:void(0)">Common Bugs and How I Fix Them
+                                            <i class="feather-arrow-up-right"></i></a></h4>
                                 </div>
                             </div>
                         </div>
@@ -1104,14 +1352,14 @@
                                 <div class="content">
                                     <div class="category-info">
                                         <div class="category-list">
-                                            <a href="javascript:void(0)">Application</a>
+                                            <a href="javascript:void(0)">Development</a>
                                         </div>
                                         <div class="meta">
                                             <!-- <span><i class="feather-clock"></i> 5 min read</span>  -->
                                         </div>
                                     </div>
-                                    <h4 class="title"><a href="javascript:void(0)">Mobile app landing design & app
-                                            maintain<i class="feather-arrow-up-right"></i></a></h4>
+                                    <h4 class="title"><a href="javascript:void(0)">My Favorite Laravel Packages <i
+                                                class="feather-arrow-up-right"></i></a></h4>
                                 </div>
                             </div>
                         </div>
@@ -1228,8 +1476,8 @@
         </div>
         <!-- End Contact section -->
 
-        <!-- Modal Portfolio Body area Start -->
-        <div class="modal fade" id="exampleModalCenter-9" tabindex="-1" role="dialog" aria-hidden="true">
+        <!-- captain steel Modal  -->
+        <div class="modal fade" id="exampleModalCenter-11" tabindex="-1" role="dialog" aria-hidden="true">
             <div class="modal-dialog modal-dialog-centered" role="document">
                 <div class="modal-content">
                     <div class="modal-header">
@@ -1243,7 +1491,7 @@
                             <div class="col-lg-6">
                                 <div class="portfolio-popup-thumbnail">
                                     <div class="image">
-                                        <img class="w-100" src="assets/images/screenshoot-4.png" alt="slide">
+                                        <img class="w-100" src="assets/images/captain.png" alt="slide">
                                     </div>
                                 </div>
                             </div>
@@ -1251,28 +1499,26 @@
                             <div class="col-lg-6">
                                 <div class="text-content">
                                     <h3>
-                                        <span>Featured - Development</span> E-shopers Online Shopping Platform with
-                                        Razorpay Integration
+                                        <span>Featured - Development</span>
+                                        Captain Steel – New UI Design & Backoffice Development
                                     </h3>
-                                    <p class="mb--30">Developed a robust and dynamic e-commerce platform, eShoper,
-                                        leveraging the power of Laravel, tailored for seamless online shopping
-                                        experiences.
-                                        Razorpay Payment Gateway Integration: Ensured secure and smooth payment
-                                        processing for end-users.
-                                        User-Centric Design: Created an intuitive and responsive interface for enhanced
-                                        usability on all devices.
-                                        Laravel UI Bootstrap Auth: Integrated advanced authentication for user security
-                                        and trust.
+                                    <p class="mb--30">
+                                        Built and improved the admin control panel for managing page content, sections,
+                                        and dynamic data.
+                                        Delivered a modern, professional UI aligned with Captain Steel's branding.
+                                        Streamlined internal management with a custom backoffice solution.
+                                        Enabled seamless real-time data updates through API integration.
+                                        Integrated RESTful APIs to sync backend data with the website and admin panel.
+                                        Worked on secure and efficient data handling between the database and
+                                        front-facing interfaces.
                                     </p>
+
                                     <div class="button-group mt--20">
-                                        <!-- <a href="#" class="rn-btn thumbs-icon">
-                                            <span>LIKE THIS</span>
-                                            <i data-feather="thumbs-up"></i>
-                                        </a>
-                                        <a href="#" class="rn-btn">
+                                        <a href="https://captainsteel.vritto.com" class="btn btn-primary rn-btn me-2"
+                                            target="_blank" rel="noopener">
                                             <span>VIEW PROJECT</span>
-                                            <i data-feather="chevron-right"></i>
-                                        </a> -->
+                                            <i data-feather="external-link"></i>
+                                        </a>
                                     </div>
 
                                 </div>
@@ -1287,7 +1533,229 @@
 
 
 
+        <!-- merino emeraldz prime modal   -->
+        <div class="modal fade" id="exampleModalCenter-10" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true"><i data-feather="x"></i></span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center">
 
+                            <div class="col-lg-6">
+                                <div class="portfolio-popup-thumbnail">
+                                    <div class="image">
+                                        <img src="assets/images/m-prime.webp" alt="slide"
+                                            class="img-fluid d-block mx-auto" style="max-height: 600px;">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6">
+                                <div class="text-content">
+                                    <h3>
+                                        <span>Featured - Development</span>
+                                        Merino eMERaldz Prime – Dynamic Application Page Development with New UI Design
+                                    </h3>
+                                    <p class="mb--30">
+                                        Developed a brand-new App page from scratch as per client requirements.
+                                        Fetched dynamic content from MySQL database using PHP to populate the new
+                                        page.
+                                        Implemented a modular code structure for reusability and maintainability.
+                                        The new page is now part of the live Merino Prime App, improving user engagement
+                                        and content visibility.
+                                        Successfully met client expectations in both design and performance.
+                                    </p>
+                                    <div class="button-group mt--20">
+                                        <a href="https://play.google.com/store/apps/details?id=com.merino.merinoprime&pcampaignid=web_share"
+                                            class="btn btn-primary rn-btn me-2" target="_blank" rel="noopener">
+                                            <span>VIEW PROJECT</span>
+                                            <i data-feather="external-link"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <!-- End of .text-content -->
+                            </div>
+                        </div>
+                        <!-- End of .row Body-->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- merino emeraldz modal  -->
+        <div class="modal fade" id="exampleModalCenter-7" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true"><i data-feather="x"></i></span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6">
+                                <div class="portfolio-popup-thumbnail">
+                                    <div class="image">
+                                        <img class="w-100" src="assets/images/Screenshot-6.png" alt="slide">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6">
+                                <div class="text-content">
+                                    <h3>
+                                        <span>Featured - Development</span> Merino Emeraldz – UI Enhancements & Website
+                                        Maintenance
+                                    </h3>
+                                    <p class="mb--30">
+                                        Implemented UI/UX improvements across multiple pages for better responsiveness
+                                        and visual appeal.
+                                        Handled website maintenance tasks, including resolving bugs and layout
+                                        issues.
+                                        Ensured consistent branding and seamless user navigation across desktop and
+                                        mobile views.
+                                        Worked closely with the design team to transform Figma layouts into functional
+                                        front-end code.
+                                        Maintained code cleanliness and optimized site speed for a smooth user
+                                        experience.
+                                    </p>
+                                    <div class="button-group mt--20">
+                                        <a href="https://merinoemeraldz.com" class="btn btn-primary rn-btn me-2"
+                                            target="_blank" rel="noopener">
+                                            <span>VIEW PROJECT</span>
+                                            <i data-feather="external-link"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <!-- End of .text-content -->
+                            </div>
+                        </div>
+                        <!-- End of .row Body-->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- KEK API Integration Modal  -->
+        <div class="modal fade" id="exampleModalCenter-1" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true"><i data-feather="x"></i></span>
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6">
+                                <div class="portfolio-popup-thumbnail">
+                                    <div class="image">
+                                        <img class="w-100" src="assets/images/Screenshot-2025.png" alt="slide">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6">
+                                <div class="text-content">
+                                    <h3>
+                                        <span>Featured - Development</span> Kohler Elite Konnect – Website Recovery,
+                                        HTML Email & API Integration
+                                    </h3>
+                                    <p class="mb--30">
+                                        Resolved critical crash issues, restoring website uptime and performance.
+                                        Created custom responsive HTML emailers for client communication and
+                                        newsletters.
+                                        Integrated third-party APIs to automate form submissions and lead capture.
+                                        Optimized backend code for smoother performance and faster page loads.
+                                        Supported marketing and sales teams by delivering fast fixes and automation.
+                                    </p>
+                                    <div class="button-group mt--20">
+                                        <a href="https://kohlerelitekonnect.com" class="btn btn-primary rn-btn me-2"
+                                            target="_blank" rel="noopener">
+                                            <span>VIEW PROJECT</span>
+                                            <i data-feather="external-link"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <!-- End of .text-content -->
+                            </div>
+                        </div>
+                        <!-- End of .row Body-->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- E-shopper modal  -->
+        <div class="modal fade" id="exampleModalCenter-9" tabindex="-1" role="dialog" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                            <span aria-hidden="true"><i data-feather="x"></i></span>
+                        </button>
+                    </div>
+
+                    <div class="modal-body">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6">
+                                <div class="portfolio-popup-thumbnail">
+                                    <div class="image">
+                                        <img class="w-100" src="assets/images/screenshoot-4.png" alt="slide">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6">
+                                <div class="text-content">
+                                    <h3>
+                                        <span>Featured - Development</span> E-shopers Online Shopping Platform with
+                                        Razorpay Integration
+                                    </h3>
+
+                                    <p class="mb--30">
+                                        Developed a robust and dynamic e-commerce platform, eShoper, leveraging the
+                                        power of Laravel,
+                                        tailored for seamless online shopping experiences.
+                                        <br><strong>Razorpay Payment Gateway Integration:</strong> Ensured secure and
+                                        smooth payment processing.
+                                        <br><strong>User-Centric Design:</strong> Responsive interface for all devices.
+                                        <br><strong>Auth:</strong> Laravel UI Bootstrap based authentication.
+                                    </p>
+
+                                    <div class="button-group mt--20">
+                                        <!-- Live project -->
+                                        <a href="#LIVE_URL#" target="_blank" rel="noopener"
+                                            class="btn btn-primary rn-btn me-2">
+                                            <span>VIEW PROJECT</span>
+                                            <i data-feather="external-link"></i>
+                                        </a>
+
+
+                                    </div>
+                                </div>
+                                <!-- End .text-content -->
+                            </div>
+                        </div>
+                        <!-- End .row -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- growmark modal   -->
         <div class="modal fade" id="exampleModalCenter-5" tabindex="-1" role="dialog" aria-hidden="true">
             <div class="modal-dialog modal-dialog-centered" role="document">
                 <div class="modal-content">
@@ -1312,28 +1780,24 @@
                                     <h3>
                                         <span>Featured - Development</span> Grow Mark a Modern Real Estate Solution
                                     </h3>
-                                    <p class="mb--30">Developed a dynamic and feature-rich real estate landing page,
-                                        titled "Grow Mark," designed to showcase property listings and services. The
-                                        layout emphasizes modern design, user-friendly navigation, and robust
-                                        functionality, catering to both buyers and sellers in the real estate market.
-                                        Responsive Design: Optimized for seamless performance across desktops, tablets,
-                                        and mobile devices.
-                                        User Authentication: Secure login system for property agents and clients.
+                                    <p class="mb--30">
+                                        Grow Mark is a modern, dynamic real estate landing page developed to effectively
+                                        showcase property listings and related services. The design focuses on
+                                        responsiveness, ensuring smooth performance across all devices, and offers a
+                                        secure login system for agents and clients. With a sleek layout and intuitive
+                                        navigation, the platform enhances user experience for both buyers and sellers in
+                                        the real estate market.
                                     </p>
                                     <div class="button-group mt--20">
-                                        <!-- <a href="#" class="rn-btn thumbs-icon">
-                                            <span>LIKE THIS</span>
-                                            <i data-feather="thumbs-up"></i>
-                                        </a>
-                                        <a href="#" class="rn-btn">
+                                        <a href="#LIVE_URL#" class="rn-btn btn btn-primary" target="_blank"
+                                            rel="noopener">
                                             <span>VIEW PROJECT</span>
-                                            <i data-feather="chevron-right"></i>
-                                        </a> -->
+                                            <i data-feather="external-link"></i>
+                                        </a>
                                     </div>
-
                                 </div>
-                                <!-- End of .text-content -->
                             </div>
+                            <!-- End of .text-content -->
                         </div>
                         <!-- End of .row Body-->
                     </div>
@@ -1342,11 +1806,7 @@
         </div>
 
 
-
-
-
-
-
+        <!-- hotel resort website modal   -->
         <div class="modal fade" id="exampleModalCenter-2" tabindex="-1" role="dialog" aria-hidden="true">
             <div class="modal-dialog modal-dialog-centered" role="document">
                 <div class="modal-content">
@@ -1360,7 +1820,8 @@
                             <div class="col-lg-6">
                                 <div class="portfolio-popup-thumbnail">
                                     <div class="image">
-                                        <img class="w-100" src="assets/images/Screenshot-1.png" alt="slide">
+                                        <img src="assets/images/Screenshot-1.png" alt="Hotel & Resort Website"
+                                            class="img-fluid d-block mx-auto" style="max-height: 600px;">
                                     </div>
                                 </div>
                             </div>
@@ -1368,27 +1829,25 @@
                             <div class="col-lg-6">
                                 <div class="text-content">
                                     <h3>
-                                        <span>Featured - Design</span> Hotel & Resort Website landing Design & Service
+                                        <span>Featured - Design</span>
+                                        Hotel & Resort Website Landing Page & Services
                                     </h3>
-                                    <p class="mb--30">Designed and developed an elegant and user-friendly landing page
-                                        for a Hotel & Resort website, focusing on delivering a seamless user experience
-                                        and showcasing the resort’s luxurious services.
-                                        Responsive Design: Ensured a flawless experience across all devices (desktop,
-                                        tablet, mobile).
-                                        Dynamic Services Section: Highlighted key offerings such as room categories, spa
-                                        services, dining options, and booking facilities.
+                                    <p class="mb--30">
+                                        Crafted an elegant and user-friendly landing page for a luxury Hotel & Resort,
+                                        ensuring a premium look and seamless browsing experience.<br>
+                                        <strong>Responsive Design:</strong> Optimized for flawless viewing on desktop,
+                                        tablet, and mobile devices.<br>
+                                        <strong>Dynamic Services Section:</strong> Highlighted key offerings such as
+                                        room categories, spa treatments, fine dining, and booking facilities.<br>
+                                        <strong>Visual Appeal:</strong> Used high-quality imagery and refined typography
+                                        to reflect the brand’s upscale identity.
                                     </p>
                                     <div class="button-group mt--20">
-                                        <!-- <a href="#" class="rn-btn thumbs-icon">
-                                            <span>LIKE THIS</span>
-                                            <i data-feather="thumbs-up"></i>
-                                        </a>
-                                        <a href="#" class="rn-btn">
+                                        <a href="#" class="btn btn-primary rn-btn" target="_blank" rel="noopener">
                                             <span>VIEW PROJECT</span>
-                                            <i data-feather="chevron-right"></i>
-                                        </a> -->
+                                            <i data-feather="external-link"></i>
+                                        </a>
                                     </div>
-
                                 </div>
                                 <!-- End of .text-content -->
                             </div>
@@ -1400,6 +1859,8 @@
         </div>
 
 
+
+        <!-- dentist website modal  -->
         <div class="modal fade" id="exampleModalCenter-3" tabindex="-1" role="dialog" aria-hidden="true">
             <div class="modal-dialog modal-dialog-centered" role="document">
                 <div class="modal-content">
@@ -1413,7 +1874,8 @@
                             <div class="col-lg-6">
                                 <div class="portfolio-popup-thumbnail">
                                     <div class="image">
-                                        <img class="w-100" src="assets/images/Screenshoot.png" alt="slide">
+                                        <img src="assets/images/Screenshoot.png" alt="Dentist Website Design"
+                                            class="img-fluid d-block mx-auto" style="max-height: 600px;">
                                     </div>
                                 </div>
                             </div>
@@ -1421,25 +1883,26 @@
                             <div class="col-lg-6">
                                 <div class="text-content">
                                     <h3>
-                                        <span>Featured - Design</span> Dentist Website Landing Design
+                                        <span>Featured - Design</span>
+                                        Dentist Website Landing Page
                                     </h3>
-                                    <p class="mb--30">Designed a modern, responsive, and user-friendly landing page
-                                        tailored for dental clinics. The layout emphasizes trust, professionalism, and a
-                                        welcoming environment to attract new patients and provide existing ones with a
-                                        seamless browsing experience.Responsive Design: Optimized for all devices,
-                                        ensuring a smooth experience on desktop, tablet, and mobile.
+                                    <p class="mb--30">
+                                        Designed a modern, responsive, and user-friendly landing page tailored for
+                                        dental clinics.<br>
+                                        <strong>Goal:</strong> Create a layout that conveys trust, professionalism, and
+                                        a welcoming environment to attract new patients while offering convenience for
+                                        existing ones.<br>
+                                        <strong>Responsive Design:</strong> Optimized for seamless browsing across
+                                        desktop, tablet, and mobile devices.<br>
+                                        <strong>Visual Focus:</strong> Clean, calm color palette and high-quality
+                                        imagery to enhance credibility and comfort.
                                     </p>
                                     <div class="button-group mt--20">
-                                        <!-- <a href="#" class="rn-btn thumbs-icon">
-                                            <span>LIKE THIS</span>
-                                            <i data-feather="thumbs-up"></i>
-                                        </a>
-                                        <a href="#" class="rn-btn">
+                                        <a href="#" class="btn btn-primary rn-btn" target="_blank" rel="noopener">
                                             <span>VIEW PROJECT</span>
-                                            <i data-feather="chevron-right"></i>
-                                        </a> -->
+                                            <i data-feather="external-link"></i>
+                                        </a>
                                     </div>
-
                                 </div>
                                 <!-- End of .text-content -->
                             </div>
@@ -1451,6 +1914,7 @@
         </div>
 
 
+        <!-- tour travel modal  -->
         <div class="modal fade" id="exampleModalCenter-4" tabindex="-1" role="dialog" aria-hidden="true">
             <div class="modal-dialog modal-dialog-centered" role="document">
                 <div class="modal-content">
@@ -1464,7 +1928,8 @@
                             <div class="col-lg-6">
                                 <div class="portfolio-popup-thumbnail">
                                     <div class="image">
-                                        <img src="assets/images/screenshot-2.png" alt="Personal Portfolio Images">
+                                        <img src="assets/images/screenshot-2.png" alt="Tour & Travel Website Design"
+                                            class="img-fluid d-block mx-auto" style="max-height: 600px;">
                                     </div>
                                 </div>
                             </div>
@@ -1472,25 +1937,25 @@
                             <div class="col-lg-6">
                                 <div class="text-content">
                                     <h3>
-                                        <span>Featured - Design</span> Tour & Travel Website Landing Design & Service
+                                        <span>Featured - Design</span>
+                                        Tour & Travel Website Landing Page
                                     </h3>
-                                    <p class="mb--30">Designed an engaging, user-centric landing page for a tour and
-                                        travel agency, focusing on inspiring wanderlust and facilitating seamless trip
-                                        planning. The design combines aesthetic appeal with functional elements to
-                                        attract travelers and convert visitors into customers.Responsive Design:
-                                        Optimized for seamless performance across desktops, tablets, and mobile devices.
+                                    <p class="mb--30">
+                                        Designed an engaging, user-focused landing page for a tour and travel agency,
+                                        crafted to inspire wanderlust while simplifying trip planning.<br>
+                                        <strong>Goal:</strong> Combine aesthetic appeal with functional design to
+                                        attract travelers and increase conversions.<br>
+                                        <strong>Responsive Design:</strong> Optimized for seamless browsing on desktop,
+                                        tablet, and mobile devices.<br>
+                                        <strong>Key Highlights:</strong> High-quality travel imagery, interactive trip
+                                        options, and clear booking CTAs.
                                     </p>
                                     <div class="button-group mt--20">
-                                        <!-- <a href="#" class="rn-btn thumbs-icon">
-                                            <span>LIKE THIS</span>
-                                            <i data-feather="thumbs-up"></i>
-                                        </a>
-                                        <a href="#" class="rn-btn">
+                                        <a href="#" class="btn btn-primary rn-btn" target="_blank" rel="noopener">
                                             <span>VIEW PROJECT</span>
-                                            <i data-feather="chevron-right"></i>
-                                        </a> -->
+                                            <i data-feather="external-link"></i>
+                                        </a>
                                     </div>
-
                                 </div>
                                 <!-- End of .text-content -->
                             </div>
@@ -1502,6 +1967,8 @@
         </div>
 
 
+
+        <!-- personal financial budget analysis modal  -->
         <div class="modal fade" id="exampleModalCenter-6" tabindex="-1" role="dialog" aria-hidden="true">
             <div class="modal-dialog modal-dialog-centered" role="document">
                 <div class="modal-content">
@@ -1515,7 +1982,9 @@
                             <div class="col-lg-6">
                                 <div class="portfolio-popup-thumbnail">
                                     <div class="image">
-                                        <img src="assets/images/Screenshot-5.png" alt="Personal Portfolio Images">
+                                        <img src="assets/images/Screenshot-5.png"
+                                            alt="Personal Financial Budget Analysis" class="img-fluid d-block mx-auto"
+                                            style="max-height: 600px;">
                                     </div>
                                 </div>
                             </div>
@@ -1523,28 +1992,26 @@
                             <div class="col-lg-6">
                                 <div class="text-content">
                                     <h3>
-                                        <span>Featured - Development</span>Personal Financial Budget Analysis
+                                        <span>Featured - Development</span>
+                                        Personal Financial Budget Analysis
                                     </h3>
-                                    <p class="mb--30">The Personal Financial Budget Analysis project focuses on creating
-                                        a comprehensive tool that helps individuals track their income, expenses, and
-                                        savings goals Income & Expense Tracking: Allows users to log and categorize
-                                        their income and expenses.
-                                        Budget Planning: Users can set monthly or annual budgets and track progress
-                                        against those goals.
-                                        Spending Analysis: Provides detailed reports and graphs to analyze spending
-                                        habits across different categories (e.g., groceries, utilities, entertainment).
+                                    <p class="mb--30">
+                                        Designed a comprehensive financial tracking tool to help individuals manage
+                                        their income, expenses, and savings goals.<br>
+                                        <strong>Income & Expense Tracking:</strong> Log and categorize transactions with
+                                        ease.<br>
+                                        <strong>Budget Planning:</strong> Set monthly or annual budgets and monitor
+                                        progress.<br>
+                                        <strong>Spending Analysis:</strong> Generate detailed reports and visual graphs
+                                        to analyze spending patterns across categories like groceries, utilities, and
+                                        entertainment.
                                     </p>
                                     <div class="button-group mt--20">
-                                        <!-- <a href="#" class="rn-btn thumbs-icon">
-                                            <span>LIKE THIS</span>
-                                            <i data-feather="thumbs-up"></i>
-                                        </a>
-                                        <a href="#" class="rn-btn">
+                                        <a href="#" class="btn btn-primary rn-btn" target="_blank" rel="noopener">
                                             <span>VIEW PROJECT</span>
-                                            <i data-feather="chevron-right"></i>
-                                        </a> -->
+                                            <i data-feather="external-link"></i>
+                                        </a>
                                     </div>
-
                                 </div>
                                 <!-- End of .text-content -->
                             </div>
@@ -1554,9 +2021,7 @@
                 </div>
             </div>
         </div>
-
         <!-- End Modal Portfolio area -->
-
 
 
 
@@ -1578,27 +2043,14 @@
                             style="width: 50%; height: 80%">
                         <div class="news-details">
                             <!-- <span class="date">2 May, 2021</span> -->
-                            <h2 class="title">T-shirt design is the part of design </h2>
-                            <p style="text-align: justify;">1. Project Overview:
-
-                                Describe the purpose of the T-shirt designs (e.g., personal project, client work, or for
-                                a brand).
-                                Explain the design process (from concept to final product).
-                                <br>
-                                2. Visual Showcase:
-                                Include high-quality images of your T-shirt designs.
-                                Show mockups (using tools like Photoshop or online mockup generators).
-                                Technical Aspects:
-                                <br>
-                                3. Mention the tools used (e.g., Adobe Illustrator, Photoshop, or Figma).
-                                Discuss any web technologies involved if you created a T-shirt design preview tool.
-                                <br>
-                                4. Development Integration:
-                                If you've built a T-shirt customization web app, explain how users can interact with it.
-                                Share code snippets or challenges faced during development.
-                                User Experience Focus:
-
-                                Discuss how you ensured a good user experience (UX) in presenting the designs online.
+                            <h2 class="title">
+                                API Integration in Laravel </h2>
+                            <p style="text-align: justify;">
+                                1. Development Services: This section lists your skills
+                                related to coding, web development, and technical solutions like backend technologies,
+                                API integrations, and database management. <br>
+                                2. Design Services: Highlight your design skills, such as UI/UX design, responsive
+                                design.
                             </p>
                         </div>
 
@@ -1652,7 +2104,8 @@
                             style="width: 50%; height: 80%">
                         <div class="news-details">
                             <!-- <span class="date">2 May, 2021</span> -->
-                            <h2 class="title">The services provide for design </h2>
+                            <h2 class="title">
+                                Common Bugs and How I Fix Them </h2>
                             <p style="text-align: justify;">1. Development Services: This section lists your skills
                                 related to coding, web development, and technical solutions like backend technologies,
                                 API integrations, and database management. <br>
@@ -1713,7 +2166,7 @@
                             style="width: 50%; height: 80%">
                         <div class="news-details">
                             <!-- <span class="date">2 May, 2021</span> -->
-                            <h2 class="title">Mobile app landing design & app maintain </h2>
+                            <h2 class="title">My Favourite Laravel Packages </h2>
                             <p style="text-align: justify;">1. Responsive Design: Ensures the landing page works across
                                 all devices. <br>
                                 2. Regular Updates & Performance Monitoring: Keeps the app up-to-date and

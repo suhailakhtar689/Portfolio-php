@@ -11,7 +11,7 @@
                             </a>
                         </div>
 
-                        <p class="description mt--30">© 2024. All rights reserved by <a target="_blank" href="">Suhail Akhtar.</a></p>
+                        <p class="description mt--30">© 2025. All rights reserved by <a target="_blank" href="">Suhail Akhtar.</a></p>
                     </div>
                 </div>
             </div>
